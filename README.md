@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a 4th-year Computer Engineering student passionate about cybersecurity, data analytics, and web application development.<br>I enjoy solving problems, learning new technologies, and building secure, data-driven applications.<br><br>🔭 Currently working on: cybersecurity projects and data analysis<br>🌱 Currently learning: ethical hacking, machine learning for security & data visualization<br>👯 Looking to collaborate on: cybersecurity research, web applications, and data analytics projects<br>💬 Ask me about: Python, Java, web security, data analysis, and backend development<br>📫 How to reach me: LinkedIn, Email<br>
+I'm a 4th-year Computer Engineering student passionate about AI, cybersecurity, data analytics, and web application development.<br>I enjoy solving problems, learning new technologies, and building secure, data-driven applications.<br><br>🔭 Currently working on: cybersecurity projects and data analysis<br>🌱 Currently learning: ethical hacking, machine learning for security & data visualization<br>👯 Looking to collaborate on: cybersecurity research, web applications, and data analytics projects<br>💬 Ask me about: Python, Java, web security, data analysis, and backend development<br>📫 How to reach me: LinkedIn, Email<br>
 
 
 ## 🌐 Socials:
